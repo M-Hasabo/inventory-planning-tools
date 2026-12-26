@@ -1,0 +1,32 @@
+{
+  "instance_name": "Four pack sizes",
+  "A": 40.0,
+  "r": 0.24,
+  "items": [
+    {
+      "id": "Item 1 (10 Liters)",
+      "a": 15.0,
+      "D": 86000.0,
+      "v": 1.0
+    },
+    {
+      "id": "Item 2 (1 Liter)",
+      "a": 15.0,
+      "D": 12500.0,
+      "v": 1.0
+    },
+    {
+      "id": "Item 3 (5 Liters)",
+      "a": 15.0,
+      "D": 350.0,
+      "v": 4.0
+    },
+    {
+      "id": "Item 4 (50 Liters)",
+      "a": 15.0,
+      "D": 60.0,
+      "v": 50.0
+    }
+  ],
+  "notes": "Course example."
+}
